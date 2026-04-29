@@ -1,0 +1,163 @@
+{"kind":"deck","id":"datamining-presentation","slideCount":6,"slideSize":{"width":1280,"height":720}}
+{"kind":"slide","slide":1,"id":"hb4lsc"}
+{"kind":"slide","slide":2,"id":"z08vle"}
+{"kind":"slide","slide":3,"id":"0yuumk"}
+{"kind":"slide","slide":4,"id":"r9yjc7"}
+{"kind":"slide","slide":5,"id":"n9p30u"}
+{"kind":"slide","slide":6,"id":"asdlpj"}
+{"kind":"image","slide":1,"id":"1","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":1,"id":"2","role":"cover contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":1,"id":"3","role":"cover accent rule","shapeType":"rect","bbox":[64,86,7,455]}
+{"kind":"textbox","slide":1,"id":"4","role":"kicker","text":"DATA MINING OPDRACHT 1","textPreview":"DATA MINING OPDRACHT 1","textChars":22,"textLines":1,"bbox":[86,88,520,26]}
+{"kind":"textbox","slide":1,"id":"5","role":"cover title","text":"Regressie en Classificatie Model","textPreview":"Regressie en Classificatie Model","textChars":32,"textLines":1,"bbox":[82,130,785,184]}
+{"kind":"textbox","slide":1,"id":"6","role":"cover subtitle","text":"Teamoverzicht van de analyse, modelkeuzes en belangrijkste resultaten voor de presentatie.","textPreview":"Teamoverzicht van de analyse, modelkeuzes en belangrijkste resultaten voor de presentatie.","textChars":90,"textLines":1,"bbox":[86,326,610,86]}
+{"kind":"shape","slide":1,"id":"7","role":"cover moment panel","shapeType":"roundRect","bbox":[86,456,390,92]}
+{"kind":"textbox","slide":1,"id":"8","role":"cover moment","text":"Data eerst, model daarna.","textPreview":"Data eerst, model daarna.","textChars":25,"textLines":1,"bbox":[112,478,336,40]}
+{"kind":"textbox","slide":1,"id":"9","role":"caption","text":"Data Mining - teampresentatie","textPreview":"Data Mining - teampresentatie","textChars":29,"textLines":1,"bbox":[64,674,260,22]}
+{"kind":"image","slide":2,"id":"1","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":2,"id":"2","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":2,"id":"3","role":"header","text":"AANPAK","textPreview":"AANPAK","textChars":6,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":2,"id":"4","role":"header","text":"02 / 06","textPreview":"02 / 06","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":2,"id":"5","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":2,"id":"6","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":2,"id":"7","role":"title","text":"Hoe we de opdracht hebben aangepakt","textPreview":"Hoe we de opdracht hebben aangepakt","textChars":35,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":2,"id":"8","role":"subtitle","text":"Voor beide deelopdrachten hebben we eerst de data verkend en daarna stap voor stap de modellen uitgebreid.","textPreview":"Voor beide deelopdrachten hebben we eerst de data verkend en daarna stap voor stap de modellen uitgebreid.","textChars":106,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":2,"id":"9","role":"card panel: Data","shapeType":"roundRect","bbox":[84,426,355.3333333333333,176]}
+{"kind":"shape","slide":2,"id":"10","role":"card accent: Data","shapeType":"rect","bbox":[84,426,8,176]}
+{"kind":"shape","slide":2,"id":"11","role":"icon badge","shapeType":"ellipse","bbox":[106,450,54,54]}
+{"kind":"shape","slide":2,"id":"12","role":"icon glyph","shapeType":"rect","bbox":[122,479,6,12]}
+{"kind":"shape","slide":2,"id":"13","role":"icon glyph","shapeType":"rect","bbox":[131,471,6,20]}
+{"kind":"shape","slide":2,"id":"14","role":"icon glyph","shapeType":"rect","bbox":[140,464,6,27]}
+{"kind":"textbox","slide":2,"id":"15","role":"card label","text":"Data","textPreview":"Data","textChars":4,"textLines":1,"bbox":[172,448,247.33333333333331,28]}
+{"kind":"textbox","slide":2,"id":"16","role":"card body: Data","text":"Kaggle train.csv voor\nregressie. Breast cancer\nvoor classificatie.","textPreview":"Kaggle train.csv voor | regressie. Breast cancer | voor classificatie.","textChars":66,"textLines":3,"bbox":[108,512,307.3333333333333,68]}
+{"kind":"shape","slide":2,"id":"17","role":"card panel: Werkwijze","shapeType":"roundRect","bbox":[463.3333333333333,426,355.3333333333333,176]}
+{"kind":"shape","slide":2,"id":"18","role":"card accent: Werkwijze","shapeType":"rect","bbox":[463.3333333333333,426,8,176]}
+{"kind":"shape","slide":2,"id":"19","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,450,54,54]}
+{"kind":"shape","slide":2,"id":"20","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,468,10,10]}
+{"kind":"shape","slide":2,"id":"21","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,477,10,10]}
+{"kind":"shape","slide":2,"id":"22","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,475,19,3]}
+{"kind":"textbox","slide":2,"id":"23","role":"card label","text":"Werkwijze","textPreview":"Werkwijze","textChars":9,"textLines":1,"bbox":[551.3333333333333,448,247.33333333333331,28]}
+{"kind":"textbox","slide":2,"id":"24","role":"card body: Werkwijze","text":"Eerst verkennen. Dan één\nvariabele. Daarna\nstapsgewijs uitbreiden.","textPreview":"Eerst verkennen. Dan één | variabele. Daarna | stapsgewijs uitbreiden.","textChars":66,"textLines":3,"bbox":[487.3333333333333,512,307.3333333333333,68]}
+{"kind":"shape","slide":2,"id":"25","role":"card panel: Doel","shapeType":"roundRect","bbox":[842.6666666666666,426,355.3333333333333,176]}
+{"kind":"shape","slide":2,"id":"26","role":"card accent: Doel","shapeType":"rect","bbox":[842.6666666666666,426,8,176]}
+{"kind":"shape","slide":2,"id":"27","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,450,54,54]}
+{"kind":"shape","slide":2,"id":"28","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,465,26,13]}
+{"kind":"shape","slide":2,"id":"29","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,474,26,13]}
+{"kind":"shape","slide":2,"id":"30","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,483,20,10]}
+{"kind":"textbox","slide":2,"id":"31","role":"card label","text":"Doel","textPreview":"Doel","textChars":4,"textLines":1,"bbox":[930.6666666666666,448,247.33333333333331,28]}
+{"kind":"textbox","slide":2,"id":"32","role":"card body: Doel","text":"Niet alleen scoren, maar ook\nverklaren waarom het model\nwerkt.","textPreview":"Niet alleen scoren, maar ook | verklaren waarom het model | werkt.","textChars":62,"textLines":3,"bbox":[866.6666666666666,512,307.3333333333333,68]}
+{"kind":"textbox","slide":2,"id":"33","role":"caption","text":"Data Mining - teampresentatie","textPreview":"Data Mining - teampresentatie","textChars":29,"textLines":1,"bbox":[64,674,260,22]}
+{"kind":"image","slide":3,"id":"1","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":3,"id":"2","role":"metrics contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":3,"id":"3","role":"header","text":"REGRESSIE","textPreview":"REGRESSIE","textChars":9,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":3,"id":"4","role":"header","text":"03 / 06","textPreview":"03 / 06","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":3,"id":"5","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":3,"id":"6","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":3,"id":"7","role":"title","text":"Huizenprijzen: belangrijkste inzichten","textPreview":"Huizenprijzen: belangrijkste inzichten","textChars":38,"textLines":1,"bbox":[64,86,700,142]}
+{"kind":"textbox","slide":3,"id":"8","role":"subtitle","text":"OverallQual bleek de sterkste losse voorspeller, maar extra woningkenmerken maakten het model pas echt sterk.","textPreview":"OverallQual bleek de sterkste losse voorspeller, maar extra woningkenmerken maakten het model pas echt sterk.","textChars":109,"textLines":1,"bbox":[66,234,700,70]}
+{"kind":"shape","slide":3,"id":"9","role":"metric panel: R^2 lineaire regressie met alleen OverallQual","shapeType":"roundRect","bbox":[92,404,330,174]}
+{"kind":"shape","slide":3,"id":"10","role":"metric accent: R^2 lineaire regressie met alleen OverallQual","shapeType":"rect","bbox":[92,404,330,7]}
+{"kind":"textbox","slide":3,"id":"11","role":"metric value","text":"0.6505","textPreview":"0.6505","textChars":6,"textLines":1,"bbox":[114,428,286,54]}
+{"kind":"textbox","slide":3,"id":"12","role":"metric label","text":"R^2 lineaire regressie met alleen OverallQual","textPreview":"R^2 lineaire regressie met alleen OverallQual","textChars":45,"textLines":1,"bbox":[116,486,282,38]}
+{"kind":"textbox","slide":3,"id":"13","role":"metric note","text":"Enkelvoudige lineaire regressie","textPreview":"Enkelvoudige lineaire regressie","textChars":31,"textLines":1,"bbox":[116,536,282,22]}
+{"kind":"shape","slide":3,"id":"14","role":"metric panel: Beste R^2 van random forest regressie","shapeType":"roundRect","bbox":[462,404,330,174]}
+{"kind":"shape","slide":3,"id":"15","role":"metric accent: Beste R^2 van random forest regressie","shapeType":"rect","bbox":[462,404,330,7]}
+{"kind":"textbox","slide":3,"id":"16","role":"metric value","text":"0.8906","textPreview":"0.8906","textChars":6,"textLines":1,"bbox":[484,428,286,54]}
+{"kind":"textbox","slide":3,"id":"17","role":"metric label","text":"Beste R^2 van random forest regressie","textPreview":"Beste R^2 van random forest regressie","textChars":37,"textLines":1,"bbox":[486,486,282,38]}
+{"kind":"textbox","slide":3,"id":"18","role":"metric note","text":"8 variabelen","textPreview":"8 variabelen","textChars":12,"textLines":1,"bbox":[486,536,282,22]}
+{"kind":"shape","slide":3,"id":"19","role":"metric panel: Laagste MAE in de beste regressiestap","shapeType":"roundRect","bbox":[832,404,330,174]}
+{"kind":"shape","slide":3,"id":"20","role":"metric accent: Laagste MAE in de beste regressiestap","shapeType":"rect","bbox":[832,404,330,7]}
+{"kind":"textbox","slide":3,"id":"21","role":"metric value","text":"18694","textPreview":"18694","textChars":5,"textLines":1,"bbox":[854,428,286,54]}
+{"kind":"textbox","slide":3,"id":"22","role":"metric label","text":"Laagste MAE in de beste regressiestap","textPreview":"Laagste MAE in de beste regressiestap","textChars":37,"textLines":1,"bbox":[856,486,282,38]}
+{"kind":"textbox","slide":3,"id":"23","role":"metric note","text":"OverallQual, GrLivArea, GarageCars, TotalBsmtSF en meer","textPreview":"OverallQual, GrLivArea, GarageCars, TotalBsmtSF en meer","textChars":55,"textLines":1,"bbox":[856,536,282,22]}
+{"kind":"textbox","slide":3,"id":"24","role":"caption","text":"Data Mining - teampresentatie","textPreview":"Data Mining - teampresentatie","textChars":29,"textLines":1,"bbox":[64,674,260,22]}
+{"kind":"image","slide":4,"id":"1","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":4,"id":"2","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":4,"id":"3","role":"header","text":"REGRESSIE","textPreview":"REGRESSIE","textChars":9,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":4,"id":"4","role":"header","text":"04 / 06","textPreview":"04 / 06","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":4,"id":"5","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":4,"id":"6","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":4,"id":"7","role":"title","text":"Waarom breidden we uit naar acht variabelen?","textPreview":"Waarom breidden we uit naar acht variabelen?","textChars":44,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":4,"id":"8","role":"subtitle","text":"Bij deze dataset leverde gerichte uitbreiding juist duidelijke winst op, zolang we de sterkste numerieke kenmerken kozen.","textPreview":"Bij deze dataset leverde gerichte uitbreiding juist duidelijke winst op, zolang we de sterkste numerieke kenmerken kozen.","textChars":121,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":4,"id":"9","role":"card panel: Startpunt","shapeType":"roundRect","bbox":[84,426,355.3333333333333,176]}
+{"kind":"shape","slide":4,"id":"10","role":"card accent: Startpunt","shapeType":"rect","bbox":[84,426,8,176]}
+{"kind":"shape","slide":4,"id":"11","role":"icon badge","shapeType":"ellipse","bbox":[106,450,54,54]}
+{"kind":"shape","slide":4,"id":"12","role":"icon glyph","shapeType":"rect","bbox":[122,479,6,12]}
+{"kind":"shape","slide":4,"id":"13","role":"icon glyph","shapeType":"rect","bbox":[131,471,6,20]}
+{"kind":"shape","slide":4,"id":"14","role":"icon glyph","shapeType":"rect","bbox":[140,464,6,27]}
+{"kind":"textbox","slide":4,"id":"15","role":"card label","text":"Startpunt","textPreview":"Startpunt","textChars":9,"textLines":1,"bbox":[172,448,247.33333333333331,28]}
+{"kind":"textbox","slide":4,"id":"16","role":"card body: Startpunt","text":"De lineaire regressie was\nnuttig als start, maar te\nbeperkt.","textPreview":"De lineaire regressie was | nuttig als start, maar te | beperkt.","textChars":60,"textLines":3,"bbox":[108,512,307.3333333333333,68]}
+{"kind":"shape","slide":4,"id":"17","role":"card panel: Sprong","shapeType":"roundRect","bbox":[463.3333333333333,426,355.3333333333333,176]}
+{"kind":"shape","slide":4,"id":"18","role":"card accent: Sprong","shapeType":"rect","bbox":[463.3333333333333,426,8,176]}
+{"kind":"shape","slide":4,"id":"19","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,450,54,54]}
+{"kind":"shape","slide":4,"id":"20","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,468,10,10]}
+{"kind":"shape","slide":4,"id":"21","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,477,10,10]}
+{"kind":"shape","slide":4,"id":"22","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,475,19,3]}
+{"kind":"textbox","slide":4,"id":"23","role":"card label","text":"Sprong","textPreview":"Sprong","textChars":6,"textLines":1,"bbox":[551.3333333333333,448,247.33333333333331,28]}
+{"kind":"textbox","slide":4,"id":"24","role":"card body: Sprong","text":"Met woonoppervlak, garage en\nkelder steeg de R^2 sterk.","textPreview":"Met woonoppervlak, garage en | kelder steeg de R^2 sterk.","textChars":55,"textLines":2,"bbox":[487.3333333333333,512,307.3333333333333,68]}
+{"kind":"shape","slide":4,"id":"25","role":"card panel: Conclusie","shapeType":"roundRect","bbox":[842.6666666666666,426,355.3333333333333,176]}
+{"kind":"shape","slide":4,"id":"26","role":"card accent: Conclusie","shapeType":"rect","bbox":[842.6666666666666,426,8,176]}
+{"kind":"shape","slide":4,"id":"27","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,450,54,54]}
+{"kind":"shape","slide":4,"id":"28","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,465,26,13]}
+{"kind":"shape","slide":4,"id":"29","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,474,26,13]}
+{"kind":"shape","slide":4,"id":"30","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,483,20,10]}
+{"kind":"textbox","slide":4,"id":"31","role":"card label","text":"Conclusie","textPreview":"Conclusie","textChars":9,"textLines":1,"bbox":[930.6666666666666,448,247.33333333333331,28]}
+{"kind":"textbox","slide":4,"id":"32","role":"card body: Conclusie","text":"Acht variabelen was best.\nGerichte uitbreiding werkte\nhier wel.","textPreview":"Acht variabelen was best. | Gerichte uitbreiding werkte | hier wel.","textChars":63,"textLines":3,"bbox":[866.6666666666666,512,307.3333333333333,68]}
+{"kind":"textbox","slide":4,"id":"33","role":"caption","text":"Data Mining - teampresentatie","textPreview":"Data Mining - teampresentatie","textChars":29,"textLines":1,"bbox":[64,674,260,22]}
+{"kind":"image","slide":5,"id":"1","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":5,"id":"2","role":"metrics contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":5,"id":"3","role":"header","text":"CLASSIFICATIE","textPreview":"CLASSIFICATIE","textChars":13,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":5,"id":"4","role":"header","text":"05 / 06","textPreview":"05 / 06","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":5,"id":"5","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":5,"id":"6","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":5,"id":"7","role":"title","text":"Borstkankerclassificatie: sterke signalen in de data","textPreview":"Borstkankerclassificatie: sterke signalen in de data","textChars":52,"textLines":1,"bbox":[64,86,700,142]}
+{"kind":"textbox","slide":5,"id":"8","role":"subtitle","text":"Zelfs één variabele gaf al een bruikbaar model, maar met meer kenmerken werd de classificatie duidelijk betrouwbaarder.","textPreview":"Zelfs één variabele gaf al een bruikbaar model, maar met meer kenmerken werd de classificatie duidelijk betrouwbaarder.","textChars":119,"textLines":1,"bbox":[66,234,700,70]}
+{"kind":"shape","slide":5,"id":"9","role":"metric panel: Accuracy met één variabele","shapeType":"roundRect","bbox":[92,404,330,174]}
+{"kind":"shape","slide":5,"id":"10","role":"metric accent: Accuracy met één variabele","shapeType":"rect","bbox":[92,404,330,7]}
+{"kind":"textbox","slide":5,"id":"11","role":"metric value","text":"85.1%","textPreview":"85.1%","textChars":5,"textLines":1,"bbox":[114,428,286,54]}
+{"kind":"textbox","slide":5,"id":"12","role":"metric label","text":"Accuracy met één variabele","textPreview":"Accuracy met één variabele","textChars":26,"textLines":1,"bbox":[116,486,282,38]}
+{"kind":"textbox","slide":5,"id":"13","role":"metric note","text":"worst concave points","textPreview":"worst concave points","textChars":20,"textLines":1,"bbox":[116,536,282,22]}
+{"kind":"shape","slide":5,"id":"14","role":"metric panel: Beste accuracy van random forest classifier","shapeType":"roundRect","bbox":[462,404,330,174]}
+{"kind":"shape","slide":5,"id":"15","role":"metric accent: Beste accuracy van random forest classifier","shapeType":"rect","bbox":[462,404,330,7]}
+{"kind":"textbox","slide":5,"id":"16","role":"metric value","text":"94.7%","textPreview":"94.7%","textChars":5,"textLines":1,"bbox":[484,428,286,54]}
+{"kind":"textbox","slide":5,"id":"17","role":"metric label","text":"Beste accuracy van random forest classifier","textPreview":"Beste accuracy van random forest classifier","textChars":43,"textLines":1,"bbox":[486,486,282,38]}
+{"kind":"textbox","slide":5,"id":"18","role":"metric note","text":"Alle 30 variabelen","textPreview":"Alle 30 variabelen","textChars":18,"textLines":1,"bbox":[486,536,282,22]}
+{"kind":"shape","slide":5,"id":"19","role":"metric panel: Aantal features dat al dicht bij het maximum kwam","shapeType":"roundRect","bbox":[832,404,330,174]}
+{"kind":"shape","slide":5,"id":"20","role":"metric accent: Aantal features dat al dicht bij het maximum kwam","shapeType":"rect","bbox":[832,404,330,7]}
+{"kind":"textbox","slide":5,"id":"21","role":"metric value","text":"3-5","textPreview":"3-5","textChars":3,"textLines":1,"bbox":[854,428,286,54]}
+{"kind":"textbox","slide":5,"id":"22","role":"metric label","text":"Aantal features dat al dicht bij het maximum kwam","textPreview":"Aantal features dat al dicht bij het maximum kwam","textChars":49,"textLines":1,"bbox":[856,486,282,38]}
+{"kind":"textbox","slide":5,"id":"23","role":"metric note","text":"Goede balans tussen eenvoud en prestatie","textPreview":"Goede balans tussen eenvoud en prestatie","textChars":40,"textLines":1,"bbox":[856,536,282,22]}
+{"kind":"textbox","slide":5,"id":"24","role":"caption","text":"Data Mining - teampresentatie","textPreview":"Data Mining - teampresentatie","textChars":29,"textLines":1,"bbox":[64,674,260,22]}
+{"kind":"image","slide":6,"id":"1","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":6,"id":"2","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":6,"id":"3","role":"header","text":"AFSLUITING","textPreview":"AFSLUITING","textChars":10,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":6,"id":"4","role":"header","text":"06 / 06","textPreview":"06 / 06","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":6,"id":"5","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":6,"id":"6","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":6,"id":"7","role":"title","text":"Wat vertellen deze resultaten ons?","textPreview":"Wat vertellen deze resultaten ons?","textChars":34,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":6,"id":"8","role":"subtitle","text":"De twee modellen laten hetzelfde patroon zien: eerst de data begrijpen, daarna pas opschalen naar een krachtiger model.","textPreview":"De twee modellen laten hetzelfde patroon zien: eerst de data begrijpen, daarna pas opschalen naar een krachtiger model.","textChars":119,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":6,"id":"9","role":"card panel: Regressie","shapeType":"roundRect","bbox":[84,426,355.3333333333333,176]}
+{"kind":"shape","slide":6,"id":"10","role":"card accent: Regressie","shapeType":"rect","bbox":[84,426,8,176]}
+{"kind":"shape","slide":6,"id":"11","role":"icon badge","shapeType":"ellipse","bbox":[106,450,54,54]}
+{"kind":"shape","slide":6,"id":"12","role":"icon glyph","shapeType":"rect","bbox":[122,479,6,12]}
+{"kind":"shape","slide":6,"id":"13","role":"icon glyph","shapeType":"rect","bbox":[131,471,6,20]}
+{"kind":"shape","slide":6,"id":"14","role":"icon glyph","shapeType":"rect","bbox":[140,464,6,27]}
+{"kind":"textbox","slide":6,"id":"15","role":"card label","text":"Regressie","textPreview":"Regressie","textChars":9,"textLines":1,"bbox":[172,448,247.33333333333331,28]}
+{"kind":"textbox","slide":6,"id":"16","role":"card body: Regressie","text":"Kwaliteit, oppervlak en\ngarage waren het\nbelangrijkst.","textPreview":"Kwaliteit, oppervlak en | garage waren het | belangrijkst.","textChars":54,"textLines":3,"bbox":[108,512,307.3333333333333,68]}
+{"kind":"shape","slide":6,"id":"17","role":"card panel: Classificatie","shapeType":"roundRect","bbox":[463.3333333333333,426,355.3333333333333,176]}
+{"kind":"shape","slide":6,"id":"18","role":"card accent: Classificatie","shapeType":"rect","bbox":[463.3333333333333,426,8,176]}
+{"kind":"shape","slide":6,"id":"19","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,450,54,54]}
+{"kind":"shape","slide":6,"id":"20","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,468,10,10]}
+{"kind":"shape","slide":6,"id":"21","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,477,10,10]}
+{"kind":"shape","slide":6,"id":"22","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,475,19,3]}
+{"kind":"textbox","slide":6,"id":"23","role":"card label","text":"Classificatie","textPreview":"Classificatie","textChars":13,"textLines":1,"bbox":[551.3333333333333,448,247.33333333333331,28]}
+{"kind":"textbox","slide":6,"id":"24","role":"card body: Classificatie","text":"Enkele kenmerken werkten al\ngoed, maar alle features\nwonnen.","textPreview":"Enkele kenmerken werkten al | goed, maar alle features | wonnen.","textChars":60,"textLines":3,"bbox":[487.3333333333333,512,307.3333333333333,68]}
+{"kind":"shape","slide":6,"id":"25","role":"card panel: Teamboodschap","shapeType":"roundRect","bbox":[842.6666666666666,426,355.3333333333333,176]}
+{"kind":"shape","slide":6,"id":"26","role":"card accent: Teamboodschap","shapeType":"rect","bbox":[842.6666666666666,426,8,176]}
+{"kind":"shape","slide":6,"id":"27","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,450,54,54]}
+{"kind":"shape","slide":6,"id":"28","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,465,26,13]}
+{"kind":"shape","slide":6,"id":"29","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,474,26,13]}
+{"kind":"shape","slide":6,"id":"30","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,483,20,10]}
+{"kind":"textbox","slide":6,"id":"31","role":"card label","text":"Teamboodschap","textPreview":"Teamboodschap","textChars":13,"textLines":1,"bbox":[930.6666666666666,448,247.33333333333331,28]}
+{"kind":"textbox","slide":6,"id":"32","role":"card body: Teamboodschap","text":"De les: goede features en\ngoede evaluatie zijn net zo\nbelangrijk.","textPreview":"De les: goede features en | goede evaluatie zijn net zo | belangrijk.","textChars":65,"textLines":3,"bbox":[866.6666666666666,512,307.3333333333333,68]}
+{"kind":"textbox","slide":6,"id":"33","role":"caption","text":"Data Mining - teampresentatie","textPreview":"Data Mining - teampresentatie","textChars":29,"textLines":1,"bbox":[64,674,260,22]}
