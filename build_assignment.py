@@ -218,6 +218,37 @@ comparison_lin = pd.DataFrame(
     }
 )
 display(comparison_lin.round(3))
+
+# Visualisatie van de lineaire regressie
+plot_df = pd.DataFrame(
+    {
+        "OverallQual": X_test_lin["OverallQual"].values,
+        "Werkelijke prijs": y_test_lin.values,
+        "Voorspelde prijs": y_pred_lin,
+    }
+).sort_values("OverallQual")
+
+plt.figure(figsize=(10, 6))
+sns.scatterplot(
+    data=plot_df,
+    x="OverallQual",
+    y="Werkelijke prijs",
+    alpha=0.6,
+    color="#457b9d",
+    label="Werkelijke prijs",
+)
+plt.plot(
+    plot_df["OverallQual"],
+    plot_df["Voorspelde prijs"],
+    color="#e63946",
+    linewidth=2.5,
+    label="Regressielijn",
+)
+plt.title("Lineaire regressie: OverallQual tegenover SalePrice")
+plt.xlabel("OverallQual")
+plt.ylabel("SalePrice")
+plt.legend()
+plt.show()
         """,
     )
 
